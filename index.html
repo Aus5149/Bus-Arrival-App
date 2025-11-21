@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Bus Arrival App</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <!--
+      Need a visual blank slate?
+      Remove all code in `styles.css`!
+    -->
+    <link rel="stylesheet" href="styles.css" />
+  
+  </head>
+  <body>
+   
+    <main>
+      <h1>Bus Arrival App</h1>
+    </main>
+    <img id="Bus" src="Bus.png" alt="" height="250px" />
+    <input
+    type="text"
+    id="busStopId"
+    name="busStopId"
+    placeholder="Enter bus stop ID"
+  />
+  
+  <button id="submit" onclick="getBusArrival()">Show Arrivals</button>
+  <script src="script.js"></script>
+  <table id="arrivalInfo">
+ <thead>
+  <tr>
+
+  <th>Bus No.</th>
+  <th>Operator</th>
+  <th>Next Arrival</th>
+  </tr>
+  <thead>
+
+<tbody>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</tbody>
+  </table>
+  </body>
+</html>
